@@ -1,0 +1,4 @@
+trojan://Aimer@188.164.159.171:443/?type=tcp&security=tls&sni=epcca.ambercc.filegear-sg.me#AM-01%20trojan%201ms
+trojan://Aimer@188.164.159.18:443/?type=ws&host=epmk.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560&security=tls&sni=epmk.ambercc.filegear-sg.me#AM-02%20trojan%201ms
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@157.228.69.153:443?mode=stream-one&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#AM-03%20vless%202ms
+vless://c009221d-2569-4db8-9a19-1e62fd6f918c@157.228.66.66:443?security=reality&encryption=none&pbk=cZ-oj84L5vfpD_kkybVOPtwMKSXn6lvY1QNyfvJBxEo&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=157.228.66.66&sid=ad640859b60c3cdf#AM-04%20vless%203ms

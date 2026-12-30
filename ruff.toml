@@ -1,0 +1,7 @@
+line-length = 79
+
+[lint]
+select = ["E", "W", "F"]
+
+[lint.per-file-ignores]
+"aggregator/sources.py" = ["E501"]
