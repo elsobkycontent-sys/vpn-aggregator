@@ -1,1 +1,2 @@
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@157.228.69.153:443?mode=stream-one&path=/api/v2/upload/3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#AM-01%20vless%20154ms
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F3fbb8f8682ada65ff65a0ae3&security=tls&encryption=none&insecure=0&host=es1.efv.me&fp=chrome&type=xhttp&allowInsecure=0&sni=es1.efv.me#AM-01%20vless%20134ms
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?allowInsecure=0&sni=es1.efv.me&fp=chrome&security=tls#AM-02%20vless%20135ms
