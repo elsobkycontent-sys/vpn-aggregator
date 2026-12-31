@@ -1,1 +1,1 @@
-trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#VG-01%20trojan%2037ms
+trojan://4863e1b2-ec2f-4c71-b862-ce533028e57e@trus.moonfree.top:443?security=tls#VG-01%20trojan%2025ms
