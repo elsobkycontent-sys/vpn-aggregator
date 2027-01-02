@@ -1,3 +1,3 @@
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?security=reality&encryption=none&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&headerType=none&fp=chrome&spx=/HesarWeb&type=tcp&flow=xtls-rprx-vision&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#AL-01%20vless%20110ms
-vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&security=reality&type=tcp&headerType=none#AL-02%20vless%20110ms
-vless://ce069292-c8bf-40dd-a6b1-87818a1e64e9@193.108.112.212:443?sni=1-aym.pages.dev&type=ws&host=1-aym.pages.dev&path=/proxyip=ProxyIP.DE.owg.dpdns.orgfp=chrome&security=tls#AL-03%20vless%20124ms
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&security=reality&type=tcp&headerType=none#AL-01%20vless%20132ms
+vless://991a2857-4944-42d7-b5da-cd62e102efee@144.31.129.48:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=firefox&pbk=Eu9Z6KZECXrwDMXBiNritZRaAR-O62AyOEh5_w-8xHE&sni=fi1.s812331.shop&sid=e5853a24e1dcb789#AL-02%20vless%20132ms
+vless://ce069292-c8bf-40dd-a6b1-87818a1e64e9@193.108.112.212:443?sni=1-aym.pages.dev&type=ws&host=1-aym.pages.dev&path=/proxyip=ProxyIP.DE.owg.dpdns.orgfp=chrome&security=tls#AL-03%20vless%20139ms
