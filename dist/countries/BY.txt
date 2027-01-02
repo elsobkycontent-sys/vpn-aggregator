@@ -1,1 +1,2 @@
-vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?alpn=h2&encryption=none&extra={#BY-01%20vless%20113ms
+vless://8d562809-fcba-4612-a8bb-e5e008c36112@134.17.14.124:443?alpn=h2&encryption=none&extra={#BY-01%20vless%20115ms
+vless://669b15b9-a618-47a6-ab0b-6210767ba6fd@185.66.68.201:8080?mode=auto&path=%2F&security=none&encryption=none&type=xhttp#BY-02%20vless%20117ms

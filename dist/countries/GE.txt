@@ -1,1 +1,2 @@
-vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@dd44c3x.ge2.silvermoss.top:443?type=xhttp&security=reality&sni=dd44c3x.ge2.silvermoss.top&pbk=JP5O0v0phRawILfx91liTeOBytqZi3Pa9xLDe27WIHo&sid=94072be2a063492e&fp=chrome&spx=/&path=/c640ef970832&mode=auto&encryption=none#GE-01%20vless%20155ms
+vless://095d1103-e60e-47d5-ab99-72b28cb1b8b2@panel.jexmuk.ir:11101?encryption=mlkem768x25519plus.native.0rtt.rXJQexb0v09QCRILZXFqkrt_LkLJSyToq13io4ScTHs&amp;type=tcp#GE-01%20vless%20126ms
+vless://878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed@dd44c3x.ge2.silvermoss.top:443?type=xhttp&security=reality&sni=dd44c3x.ge2.silvermoss.top&pbk=JP5O0v0phRawILfx91liTeOBytqZi3Pa9xLDe27WIHo&sid=94072be2a063492e&fp=chrome&spx=/&path=/c640ef970832&mode=auto&encryption=none#GE-02%20vless%20157ms
